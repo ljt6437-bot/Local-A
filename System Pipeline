@@ -1,0 +1,43 @@
+CAMERAS
+   │
+   ▼
+Frame Capture
+   │
+   ▼
+VISION PROCESSING
+YOLO + Tracking
+   │
+   ▼
+Embedding Extraction
+   │
+   ▼
+VECTOR INDEX (FAISS)
+Data Structure: ANN Vector Tree
+Purpose: identity matching
+   │
+   ▼
+IDENTITY MATCH
+   │
+   ▼
+EXECUTION ENGINE
+(Python logic)
+   │
+   ├── Hash Map
+   │      alias → user ID
+   │
+   ├── Graph Structure
+   │      camera transition learning
+   │
+   ├── Priority Queue
+   │      camera search ordering
+   │
+   └── Event Log Database
+          sightings + timestamps
+   │
+   ▼
+PROFILE STORAGE
+Filesystem folders
+   │
+   ▼
+REASONING AI
+LLM queries structured data

@@ -18,7 +18,7 @@ class Driver {
 
   update() {
     if (this.status === "BUSY") {
-      this.busyTimer--;
+      this.busyTimer--; 
       if (this.busyTimer <= 0) {
         this.status = "AVAILABLE";
         this.currentRide = null;
